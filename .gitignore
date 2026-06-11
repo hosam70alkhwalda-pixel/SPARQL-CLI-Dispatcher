@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# Pytest
+.pytest_cache/
+.cache/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter (if exists later)
+.ipynb_checkpoints/
+
+# Environment variables (important if you add later)
+.env
+
+# RDF / Fuseki / local data exports (optional depending on your setup)
+*.db
+*.sqlite
+
+# Temporary files
+*.tmp
